@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {
   ROOM,
+  WINDOWS,
   CLOSET,
   DOOR,
   REWIND_TABLE,
@@ -182,13 +183,15 @@ export function buildCeilingFixtures() {
   const group = new THREE.Group();
   group.name = 'ceiling-fixtures';
   const east = ROOM.depth;
+  const centerPort = WINDOWS.find(({ n }) => n === 4);
+  const boxCenter = (centerPort.x0 + centerPort.x1) / 2;
   group.add(
     box('duct', DUCT_COLOR, [0, ROOM.height - DUCT.height, east - DUCT.z1], [ROOM.width, ROOM.height, east - DUCT.z0]),
     box(
       'exhaust-box',
       DUCT_COLOR,
-      [ROOM.width / 2 - EXHAUST_BOX.width / 2, ROOM.height - EXHAUST_BOX.hang, EXHAUST_BOX.z0],
-      [ROOM.width / 2 + EXHAUST_BOX.width / 2, ROOM.height, EXHAUST_BOX.z1],
+      [boxCenter - EXHAUST_BOX.width / 2, EXHAUST_BOX.y0, EXHAUST_BOX.z0],
+      [boxCenter + EXHAUST_BOX.width / 2, EXHAUST_BOX.y1, EXHAUST_BOX.z1],
     ),
   );
   return group;

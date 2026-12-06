@@ -40,7 +40,7 @@ Numbered 1 to 8, south to north.  The low windows are probably projection ports 
 ## Ceiling
 
 - **Duct:** runs the full width; 46 to 58 out from the east wall; 12 wide, 5.5 tall.
-- **Exhaust box:** 45.5 to 54 out from the west wall; 8.5 by 8.5; hangs 9.5 below the ceiling.
+- **Exhaust box:** 8.5 by 8.5 underneath, 10 tall, with underside at 78 above the floor (top at 88). Aligned with the center of window 4. Richard measured 45 from the west wall; the endpoint is not confirmed, so the model retains its previous bounds of 45.5 to 54. The top extends 1 into the modeled ceiling; the local ceiling and junction geometry are not verified.
 
 ## Equipment
 
@@ -113,7 +113,7 @@ In the model as the "Hallway and outside floor (placeholder)" toggle (light gray
 
 ## Still to measure
 
-- The exhaust box's distance from the south or north wall
+- Confirm the endpoint of the exhaust box’s 45-inch west-wall measurement and the ceiling geometry immediately above it.
 - The heights of the three shelves above the rewind table
 - Where the exhaust box leads, and whether its fan still works and can pull at least 300 CFM
 - The Barco's lens position on its front face

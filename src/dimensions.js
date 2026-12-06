@@ -59,10 +59,9 @@ export const CONTROL_BOX = { x0: 77, x1: 101, y0: 39, y1: 50.5, baseDepth: 7, ba
 // wall.  height: how far it hangs below the ceiling.
 export const DUCT = { z0: 46, z1: 58, height: 5.5 };
 
-// Exhaust box hanging from the ceiling.  z0/z1: distance out from the west
-// wall.  hang: how far it hangs below the ceiling.  Its position along the
-// wall isn't measured; it's centered between the south and north walls.
-export const EXHAUST_BOX = { z0: 45.5, z1: 54, width: 8.5, hang: 9.5 };
+// Exhaust box aligned with window 4. Vertical bounds are above the floor.
+// West-wall bounds are retained until the endpoint of the 45 in reading is confirmed.
+export const EXHAUST_BOX = { z0: 45.5, z1: 54, width: 8.5, y0: 78, y1: 88 };
 
 // Rewind table next to the door, on its north side.
 // x0/x1: distance from the south wall.  gap: space between the table and the
